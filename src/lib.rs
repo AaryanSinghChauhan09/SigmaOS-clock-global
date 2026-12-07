@@ -97,14 +97,8 @@ impl GlobalClockRegistry {
         self.cities
             .iter()
             .filter_map(|c| {
-                self.local_time(&c.city, unix_secs).map(|t| {
-                    format!(
-                        "{}  {} ({:+})",
-                        c.city,
-                        t.format_24h(),
-                        c.utc_offset_hours
-                    )
-                })
+                self.local_time(&c.city, unix_secs)
+                    .map(|t| format!("{}  {} ({:+})", c.city, t.format_24h(), c.utc_offset_hours))
             })
             .collect()
     }
@@ -158,9 +152,19 @@ mod tests {
 
     #[test]
     fn format_12h() {
-        let t = LocalTime { hour: 15, minute: 4, second: 9, day_offset: 0 };
+        let t = LocalTime {
+            hour: 15,
+            minute: 4,
+            second: 9,
+            day_offset: 0,
+        };
         assert_eq!(t.format_12h(), "3:04 PM");
-        let t2 = LocalTime { hour: 0, minute: 30, second: 0, day_offset: 0 };
+        let t2 = LocalTime {
+            hour: 0,
+            minute: 30,
+            second: 0,
+            day_offset: 0,
+        };
         assert_eq!(t2.format_12h(), "12:30 AM");
     }
 }
