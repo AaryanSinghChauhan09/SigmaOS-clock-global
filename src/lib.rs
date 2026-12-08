@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-clock-global — world clock registry (SigmaOS `elsewhen` parity).
 //!
 //! Tracks cities with UTC offsets and formats their local time from a
