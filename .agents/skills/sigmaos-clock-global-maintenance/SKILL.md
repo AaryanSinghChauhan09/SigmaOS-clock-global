@@ -1,6 +1,6 @@
 ---
 name: sigmaos-clock-global-maintenance
-description: Maintain SigmaOS-clock-global (system): Global timezone and world clock indicator applet
+description: "Maintain SigmaOS-clock-global (system): Global timezone and world clock indicator applet"
 ---
 
 # SigmaOS-clock-global Maintenance & Parity Skill
