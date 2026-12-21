@@ -4,7 +4,7 @@ Global timezone and world clock indicator applet
 
 ## Overview
 
-`SigmaOS-clock-global` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-clock-global` — Global timezone and world clock indicator applet. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
