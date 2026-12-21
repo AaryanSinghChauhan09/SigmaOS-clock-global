@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-clock-global` code, tests, manifests,
 | **Category** | Utilities |
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 4 |
 | **Provides** | None declared |
 | **Depends on** | None declared |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Implemented
+- **Test Evidence:** 5 unit tests passing with cargo test --offline
+- **Next Milestone:** Hardware and runtime integration
+- **CI Workflows:** ci.yml, repository-hygiene.yml
+- **Git State:** `main` @ 42bf28c; clean, pushed
 
 ## 3. Rules & Guidelines
 
