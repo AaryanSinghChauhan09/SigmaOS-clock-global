@@ -4,6 +4,10 @@ tier = 4
 description = "Global timezone and world clock indicator applet"
 contracts = ['global-clock', 'timezone-converter', 'world-clock-widget']
 upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/elsewhen']
+[contract]
+provides = []
+depends_on = ["SigmaOS-system"]
+
 [maturity]
 status = "Implemented"
 test_evidence = "5 unit tests passing with cargo test --offline"
