@@ -2,6 +2,7 @@
 name = "SigmaOS-clock-global"
 tier = 4
 description = "Global timezone and world clock indicator applet"
+license = "GPL-3.0-or-later"
 contracts = ['global-clock', 'timezone-converter', 'world-clock-widget']
 upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/elsewhen']
 [contract]
