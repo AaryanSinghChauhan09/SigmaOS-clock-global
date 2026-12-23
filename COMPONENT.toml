@@ -5,7 +5,7 @@ description = "Global timezone and world clock indicator applet"
 language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['global-clock', 'timezone-converter', 'world-clock-widget']
-upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/elsewhen']
+upstream = ["https://github.com/AaryanSinghChauhan09/elsewhen"]
 [contract]
 provides = []
 depends_on = ["SigmaOS-system"]
